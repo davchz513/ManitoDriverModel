@@ -1,0 +1,12 @@
+recorder
+fotos_presentacion
+
+
+**/__pycache__
+
+__pycache__
+
+datasets/
+*.mp4
+*.npz
+*.csv
